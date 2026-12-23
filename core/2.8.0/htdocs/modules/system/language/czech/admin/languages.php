@@ -1,8 +1,8 @@
 <?php
 
 define('_AM_SYSTEM_LANGUAGES_FLAG', 'Vlajka (volitelné)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'Automatický příznak (podle jazyka)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Příznak je přiřazen automaticky. Vyberte místní PNG z obrázků/příznaků, které chcete přepsat, nebo vymažte název souboru a obnovte automatickou volbu.');
+define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'Automatická vlajka (podle jazyka)');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Vlajka se přiřazuje automaticky. Vyberte jinou z images/flags, nebo se vraťte k automatické vlajce.');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', 'Stáhněte si výsledky');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', 'Staženo a nainstalováno');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', 'ZIP odeslán do prohlížeče (není nainstalováno)');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', 'Zdrojové soubory %d byly aktualizo
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', 'Náhled kódu');
 define('_AM_SYSTEM_LANGUAGES_FILTER', 'Filtrujte podle názvu jazyka nebo kódu');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', 'Vybráno (včetně skrytých řádků):');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', 'Zobrazit novým návštěvníkům jazyk jejich prohlížeče, pokud je zde povolen');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', 'Jinak noví návštěvníci uvidí výchozí jazyk. Jazykový blok a jazyk v uživatelském profilu mají vždy přednost.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', 'Vymazat mezipaměť překladu');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', 'Obnovte překlady po ručních úpravách. Také vymaže veškerou vykreslenou výstupní mezipaměť Smarty.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', 'Mezipaměti překladu a výstupu Smarty byly vymazány.');

@@ -82,4 +82,5 @@ define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Povolí vestavěný systém správy nab�
 // XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Povolit správu jazyků');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Spravujte registr národních prostředí, jazykové balíčky, kontroly stavu a přepsání překladů webu.');
+define('_MI_SYSTEM_PREFERENCE_BROWSER_LANGUAGE', 'Začít v jazyce prohlížeče');
 define('_MI_SYSTEM_BNAME14', 'Přepínač jazyků');
