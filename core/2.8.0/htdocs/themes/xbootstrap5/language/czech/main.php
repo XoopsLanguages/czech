@@ -68,3 +68,35 @@ define('THEME_ACCOUNT_TOOLBAR', 'Panel nástrojů');
 //2.7.1
 //Comment view options (used by modules/system/system_comments_controls.tpl)
 define('THEME_COMMENT_OPTIONS', 'Možnosti zobrazení komentářů');
+
+// XOOPS 2.8.0
+define('THEME_TOOLBAR_SHOW_BLOCK_EDIT', 'Úpravy bloků');
+define('THEME_TOOLBAR_EDIT_THIS_BLOCK', 'Upravit tento blok');
+define('THEME_TOOLBAR_SETTINGS', 'Nastavení');
+define('THEME_TOOLBAR_CONTROL_PANEL', 'Ovládací panel');
+define('THEME_TOOLBAR_SYSTEM_CONFIG', 'Konfigurace systému');
+define('THEME_TOOLBAR_PREFERENCES', 'Předvolby');
+define('THEME_TOOLBAR_SYSTEM_MODULE', 'Systémový modul');
+define('THEME_TOOLBAR_GENERAL_SETTINGS', 'Obecné nastavení');
+define('THEME_TOOLBAR_MENUS', 'Nabídky');
+define('THEME_TOOLBAR_LANGUAGES', 'Jazyky');
+define('THEME_TOOLBAR_TOOLS', 'Nástroje');
+define('THEME_TOOLBAR_SYSTEM_OPTIONS', 'Možnosti systému');
+define('THEME_TOOLBAR_MODULES', 'Moduly');
+define('THEME_TOOLBAR_BLOCKS', 'Bloky');
+define('THEME_TOOLBAR_TEMPLATES', 'Šablony');
+define('THEME_TOOLBAR_MAINTENANCE', 'Údržba');
+define('THEME_TOOLBAR_DEBUGMODE', 'Režim ladění');
+define('THEME_TOOLBAR_THIS_MODULE', 'Tento modul');
+define('THEME_TOOLBAR_USER_TOOLS', 'Uživatel');
+define('THEME_TOOLBAR_USERS', 'Uživatelé');
+define('THEME_TOOLBAR_GROUPS', 'Skupiny');
+define('THEME_TOOLBAR_RANKS', 'Hodnosti');
+define('THEME_TOOLBAR_FIND', 'Hledat');
+define('THEME_TOOLBAR_MAIL', 'Pošta');
+define('THEME_TOOLBAR_COMMENTS', 'Komentáře');
+define('THEME_TOOLBAR_IMAGE_TOOLS', 'Obrázek');
+define('THEME_TOOLBAR_IMAGES', 'Obrázky');
+define('THEME_TOOLBAR_AVATARS', 'Avatary');
+define('THEME_TOOLBAR_SMILIES', 'Smajlíky');
+define('THEME_TOOLBAR_BANNERS', 'Bannery');

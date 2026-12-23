@@ -63,3 +63,7 @@ define('_AM_SYSTEM_MAINTENANCE_CHOICE2', 'Zkontrolovat tabulku/tabulky');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE4', 'Analyzovat tabulku/tabulky');
 define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'záznam(y)');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE1', 'Optimalizovat tabulku/tabulky');
+
+// ---- scaffolded for [czech] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'Adresář pro výpisy se nepodařilo vytvořit nebo zabezpečit, proto nebyl zapsán žádný výpis.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'Výpis byl zapsán, ale jeho oprávnění se nepodařilo omezit na vlastníka (0600). Před ponecháním na serveru soubor zkontrolujte.');

@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'Odkazy');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'Položky');
+
+// ---- scaffolded for [czech] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'Žádné zveřejněné bezpečnostní upozornění se netýká nainstalované verze (zkontrolováno přes Packagist).');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Kontrola bezpečnostních upozornění není k dispozici.');

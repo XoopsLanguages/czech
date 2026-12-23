@@ -276,3 +276,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [czech] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'Zobrazit heslo');
+define('_HIDE_PASSWORD', 'Skrýt heslo');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'Účet nebyl uložen: nepodařilo se přečíst jeho aktuální úroveň. Zkuste to prosím znovu.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'Účet nebyl aktivován: nepodařilo se zapomenout jeho zapamatovaná zařízení. Zkuste to prosím znovu.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'Účet nebyl uložen: jeho úroveň mezitím změnil někdo jiný. Načtěte účet znovu a zkuste to znovu.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'Účet se nepodařilo uložit.');

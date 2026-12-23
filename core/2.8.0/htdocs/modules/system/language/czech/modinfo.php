@@ -79,7 +79,7 @@ define('_MI_DEFAULT_NOTIFICATION_METHOD_PM', 'Soukromá zpráva');
 define('_MI_SYSTEM_MENUS_ACTIVE', 'Povolit systém nabídek');
 define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Povolí vestavěný systém správy nabídek pro navigaci na webu');
 
-//2.8.0
+// XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Povolit správu jazyků');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Spravujte registr národních prostředí, jazykové balíčky, kontroly stavu a přepsání překladů webu.');
 define('_MI_SYSTEM_BNAME14', 'Přepínač jazyků');

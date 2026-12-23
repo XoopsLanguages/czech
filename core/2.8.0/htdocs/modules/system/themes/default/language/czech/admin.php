@@ -58,3 +58,9 @@ define('_OXYGEN_HELP_DESC_3', 'Pokud potřebujete další pomoc a informace k po
 //2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'Composer balíčky');
 
+
+// ---- scaffolded for [czech] from english/htdocs/modules/system/themes/default/language/english/admin.php ----
+define('_OXYGEN_EDITORS', 'Editory');
+define('_OXYGEN_DARK_MODE', 'Tmavý režim');
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', 'Žádné zveřejněné bezpečnostní upozornění se netýká nainstalované verze (zkontrolováno přes Packagist).');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Kontrola bezpečnostních upozornění není k dispozici.');

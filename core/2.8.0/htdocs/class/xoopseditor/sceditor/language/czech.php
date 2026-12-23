@@ -39,3 +39,9 @@ define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', 'Šířka:');
 define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', 'Výška:');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI', 'Odkaz na wiki');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', 'Stránka wiki:');
+
+// ---- scaffolded for [czech] from english/htdocs/class/xoopseditor/sceditor/language/english.php ----
+define('_XOOPS_EDITOR_SCEDITOR_MP3', 'Zvuk MP3');
+define('_XOOPS_EDITOR_SCEDITOR_MP3_PROMPT', 'Adresa URL souboru MP3 (https://.../soubor.mp3):');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_FAILED', 'Obrázek se nepodařilo nahrát:');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_TOOBIG', 'Obrázek je větší, než tato kategorie obrázků povoluje.');

@@ -209,3 +209,12 @@ define('_WEBSITE_CENSOR_REPLACE', 'Jejda');
 // 2.7.1
 define('MISSING_REQUIRED_EXTENSIONS', 'Required PHP extensions are missing');
 define('MISSING_REQUIRED_EXTENSIONS_MSG', 'XOOPS cannot be installed because the following mandatory PHP extension(s) are not available: %s. Enable them in your PHP configuration (php.ini) and restart your web server, then reload this page.');
+
+// ---- scaffolded for [czech] from english/htdocs/install/language/english/install.php ----
+define('ADMIN_SHOW_PASSWORDS', 'Zobrazit hesla');
+define('ADMIN_HIDE_PASSWORDS', 'Skrýt hesla');
+define('ERR_PASSWORD_CHARACTER', 'Heslo obsahuje znak, který nelze použít.');
+define('TOGGLE_NAVIGATION', 'Přepnout navigaci');
+
+// XOOPS 2.8.0
+define('ERR_LIBRARIES_NOT_INSTALLED', 'Knihovny XOOPS nejsou v této složce nainstalovány: chybí vendor/autoload.php nebo knihovna XMF. Použijte balíček vydání, který je obsahuje, nebo spusťte "composer install" v kořenové složce zdrojového kódu.');

@@ -70,3 +70,7 @@ define('_AM_SYSTEM_USAGE', 'Využití');
 define('_AM_SYSTEM_ACTIVE', 'Aktivní');
 define('_AM_SYSTEM_MENUS', 'nabídky');
 define('_AM_SYSTEM_MENUS_DESC', 'Správa navigačních nabídek webu');
+
+// XOOPS 2.8.0
+define('_AM_SYSTEM_LANGUAGES', 'Jazyky');
+define('_AM_SYSTEM_LANGUAGES_DESC', 'Spravujte nainstalované jazyky rozhraní, stav jazykových balíčků a vlastní překlady webu.');

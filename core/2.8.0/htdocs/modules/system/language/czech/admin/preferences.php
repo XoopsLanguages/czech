@@ -311,3 +311,33 @@ define('_MD_AM_TWOFACTORMODE', 'Dvoufaktorové ověřování');
 define('_MD_AM_TWOFACTORMODEDSC', 'Vypnuto pozastaví každou výzvu druhého faktoru při zachování registrace každého člena. Volitelné umožňuje členům zaregistrovat aplikaci pro ověřování nebo e-mailové kódy a vyzývá již zaregistrované členy.');
 define('_MD_AM_TWOFACTORMODE_OFF', 'Vypnuto (pozastaveno)');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'Volitelné');
+
+// ---- scaffolded for [czech] from english/htdocs/modules/system/language/english/admin/preferences.php ----
+define('_MD_AM_EDITORS', 'Editory');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'Tlačítka panelu nástrojů SCEditor');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', 'Tlačítka zobrazená na panelu nástrojů SCEditor. Zachovávají standardní pořadí a seskupení; zrušením zaškrtnutí tlačítko skryjete. Tlačítko mp3 se zobrazí, jen když je rozšíření mp3 zapnuto v souboru config.php nástroje textsanitizer (xoops_data/configs/textsanitizer/).');
+define('_MD_AM_SCEDITOR_PLUGINS', 'Zásuvné moduly SCEditor');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', 'Volitelné zásuvné moduly SCEditor, které se mají načíst: autosave (obnoví neodeslaný text), autoyoutube (změní vložené odkazy na YouTube na videa), plaintext (vložení jako prostý text), undo (historie zpět/znovu).');
+define('_MD_AM_SCEDITOR_EMOTICONS', 'Povolit v SCEditoru emotikony?');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', 'Zobrazí tlačítko emotikon a při psaní změní kódy smajlíků na obrázky. Smajlíky pocházejí z nabídky Systém > Smajlíci.');
+define('_MD_AM_SCEDITOR_RESIZE', 'Povolit změnu velikosti SCEditoru?');
+define('_MD_AM_SCEDITOR_RESIZEDSC', 'Umožní uživatelům změnit velikost editoru tažením za spodní okraj.');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', 'Zvětšovat SCEditor podle obsahu?');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', 'Automaticky zvětšuje výšku editoru s rostoucím textem.');
+define('_MD_AM_SCEDITOR_SPELLCHECK', 'Povolit v SCEditoru kontrolu pravopisu?');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', 'Při psaní používá kontrolu pravopisu prohlížeče.');
+define('_MD_AM_SCEDITOR_WIDTH', 'Šířka SCEditoru');
+define('_MD_AM_SCEDITOR_WIDTHDSC', 'Výchozí šířka, například 100% nebo 600px. Modul, který si nastaví vlastní šířku, si ji ponechá.');
+define('_MD_AM_SCEDITOR_HEIGHT', 'Výška SCEditoru');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', 'Výchozí výška, například 400px. Modul, který si nastaví vlastní výšku, si ji ponechá.');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'Kategorie obrázků přetažených do SCEditoru');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', 'ID kategorie obrázků, do které se ukládají obrázky přetažené nebo vložené do editoru (viz Systém > Obrázky). Hodnota 0 tuto funkci vypne. Obrázky mohou přetahovat pouze přihlášení uživatelé, kteří smějí nahrávat do této kategorie.');
+
+// XOOPS 2.8.0
+define('_MD_AM_SAMESITE_LAX', 'Lax');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
+define('_MD_AM_MODULE_THEME_SITE', '— Výchozí pro web —');

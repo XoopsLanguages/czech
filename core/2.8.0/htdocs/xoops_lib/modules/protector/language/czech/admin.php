@@ -11,7 +11,7 @@ define('_AM_TH_ZÁSTUPCE', 'AGENT');
 define('_AM_TH_TYPE', 'Typ');
 define('_AM_TH_DESCRIPTION', 'Popis');
 define('_AM_TH_BADIPS','Špatné adresy IP<br><br><span style="font-weight:normal;">Napište každé IP řádek<br>prázdný znamená, že všechny adresy IP jsou povoleny</span>');
-define('_AM_TH_GROUP1IPS','Povolené adresy IP pro skupinu=1<br><br><span style="font-weight:normal;">Napište každý IP řádek.<br>192.168. znamená 192.168.*<br>blank znamená, že všechny adresy IP jsou povoleny</span>');
+define('_AM_TH_GROUP1IPS','Povolené IP adresy pro skupinu=1<br><br><span style="font-weight:normal;">Zadejte jednu adresu nebo předponu na řádek. Předpony končí tečkou nebo dvojtečkou (192.168. nebo 2001:db8:).<br>Zahrňte svou aktuální IP adresu, nebo ponechte prázdné, aby byly povoleny všechny IP adresy.</span>');
 define('_AM_LABEL_COMPACTLOG', 'Kompaktní log');
 define('_AM_BUTTON_COMPACTLOG', 'Komprimovat!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'Duplicitní (IP,Typ) záznamy budou odstraněny');
@@ -69,3 +69,6 @@ define('_AM_ADMINSTATS_LAST_HOUR', 'Poslední hodina');
 
 //2.7.1 backfilled translations
 define('_AM_TH_AGENT', 'AGENT');
+
+// ---- scaffolded for [czech] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'Nebyl uložen ani jeden seznam. Zadejte platné adresy nebo předpony skupiny 1, které zahrnují vaši aktuální IP adresu, nebo ponechte pole prázdné, aby byly povoleny všechny IP adresy.');

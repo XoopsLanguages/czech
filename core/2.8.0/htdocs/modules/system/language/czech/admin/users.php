@@ -145,3 +145,6 @@ define('_AM_SYSTEM_USERS_USERSFOUND', 'Nalezeno %s uživatelů');
 
 //2.7.4
 define('_AM_SYSTEM_USERS_NO_SUCH_USER', 'Žádný takový uživatel');
+
+// ---- scaffolded for [czech] from english/htdocs/modules/system/language/english/admin/users.php ----
+define('_AM_SYSTEM_USERS_INVALID_EMAIL', 'E-mailová adresa není platná');

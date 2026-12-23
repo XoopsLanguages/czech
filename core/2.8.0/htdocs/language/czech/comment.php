@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'Zakázat komentáře');
 define('_CM_USER', 'Jméno');
 define('_CM_EMAIL', 'E-mail');
 define('_CM_URL', 'Webová stránka');
+
+// ---- scaffolded for [czech] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'Komentář se nepodařilo uložit.');

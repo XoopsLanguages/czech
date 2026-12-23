@@ -37,3 +37,6 @@ define('_CONTINUE', 'Pokračovat');
 define('XOOPS_ERROR_ENCOUNTERED', 'Chyba');
 define('XOOPS_ERROR_SEE_BELOW', 'Podívejte se níže na zprávy.');
 define('_FILE_ACCESS_ERROR', 'Nelze získat přístup k souboru %s');
+
+// ---- scaffolded for [czech] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'Přepnout navigaci');

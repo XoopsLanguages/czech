@@ -123,3 +123,21 @@ define('_US_DESCRIPTIONMAX', 'Maximální délka: %s');
 
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', 'Opravdu se chcete odhlásit?');
+
+// ---- scaffolded for [czech] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', 'Heslo obsahuje znak, který nelze použít.');
+define('_US_PWDTOOLONG', 'Heslo překračuje maximální délku.');
+define('_US_FORGETDEVICES', 'Zapomenout zapamatovaná zařízení');
+define('_US_FORGETDEVICES_CONFIRM', 'Zrušit automatické přihlašování na všech zařízeních, která si tento účet pamatují? Každé z nich se příště zeptá na vaše heslo. Relace, které jsou již otevřené na jiných zařízeních, zůstanou otevřené, dokud neskončí; chcete-li ukončit i je, změňte si heslo.');
+define('_US_FORGETDEVICES_DONE', 'Vaše zapamatovaná zařízení byla zapomenuta. Každé z nich se příště zeptá na vaše heslo.');
+define('_US_FORGETDEVICES_FAILED', 'Vaše zapamatovaná zařízení se nepodařilo zapomenout. Zkuste to prosím později.');
+define('_US_REMEMBER_NOT_CLEARED', 'Zapamatované přihlášení na tomto zařízení se nepodařilo na serveru zrušit. Jeho majitel je může zastavit volbou „Zapomenout zapamatovaná zařízení“ v nastavení svého účtu.');
+define('_US_LOGOUT_UNCONFIRMED', 'Toto zařízení je odhlášeno, ale web nemohl potvrdit, že jeho zapamatované přihlášení bylo zrušeno. Pokud se domníváte, že byl soubor cookie zkopírován, použijte volbu „Zapomenout zapamatovaná zařízení“ nebo si změňte heslo.');
+define('_US_REMEMBER_NOT_SAVED', 'Jste přihlášeni, ale toto zařízení se nepodařilo zapamatovat. Příště budete požádáni o heslo.');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', 'Webmasteři');
+define('_US_GROUP_USERS', 'Registrovaní uživatelé');
+define('_US_GROUP_ANONYMOUS', 'Anonymní uživatelé');
+define('_US_LANGUAGE', 'Jazyk');
+define('_US_LANGUAGE_DESC', 'Vyberte jazyk pro svůj účet.');

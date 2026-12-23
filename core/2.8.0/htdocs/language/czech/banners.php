@@ -47,3 +47,8 @@ define('_BANNERS_NO_FLASH', '>Omlouváme se, soubory Flash (.swf) již nejsou po
 
 //2.7.1 backfilled translations
 define('_BANNERS_LOGGEDOUT', 'Odhlášeno z reklamního panelu');
+
+// ---- scaffolded for [czech] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'Odhlásit se ze zóny klienta bannerů?');
+define('_BANNERS_LOGGED_OUT', 'Byli jste odhlášeni ze zóny klienta bannerů.');
+define('_BANNERS_SEND_STATS_CONFIRM', 'Odeslat statistiky bannerů %d na e-mailovou adresu vašeho účtu?');

@@ -13,3 +13,6 @@
  * Souvisí se souborem editor_registry.php
  */
 define('_XOOPS_EDITOR_DHTMLTEXTAREA', 'DHTML formulář s xCode');
+
+// ---- scaffolded for [czech] from english/htdocs/class/xoopseditor/textarea/language/english.php ----
+define('_XOOPS_EDITOR_TEXTAREA', 'Prostý text');

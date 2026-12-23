@@ -48,3 +48,13 @@ define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "Blok 'Waiting Contents' je od v
 
 //2.7.1 backfilled translations
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'Výška bloku (řádky)');
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'Jazyk');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'Zobrazení jazyka');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'Mřížka vlajek');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'Vlajky a původní názvy');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'Pouze původní názvy');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'Rozevírací seznam');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'Sloupce (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'Šířka vlajky v pixelech (16–48)');
